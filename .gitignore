@@ -1,0 +1,28 @@
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Knowledge base runtime files (user-generated)
+# Don't commit actual knowledge bases at repository root — keep the example/ committed
+/inbox/_processed/
+/log.md
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
